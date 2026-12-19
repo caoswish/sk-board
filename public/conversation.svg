@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none">
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ff9482"/><stop offset=".44" stop-color="#ff553d"/><stop offset="1" stop-color="#ed263a"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#ffdd80"/><stop offset="1" stop-color="#ff8e23"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#fff3e5"/></linearGradient>
+<filter id="shadow" x="-50%" y="-50%" width="220%" height="220%"><feDropShadow dx="1" dy="13" stdDeviation="12" flood-color="#d35137" flood-opacity=".23"/></filter>
+<filter id="blur" x="-50%" y="-150%" width="220%" height="400%"><feGaussianBlur stdDeviation="8"/></filter>
+<path id="bubble" d="M37 0H120Q157 0 157 37V79Q157 116 120 116H78L46 137Q37 143 37 132V116Q0 116 0 79V37Q0 0 37 0Z"/>
+<path id="spark" d="M0 -13 Q1 -2 11 0 Q1 2 0 13 Q-2 2 -11 0 Q-2 -2 0 -13"/>
+</defs>
+<circle cx="277" cy="170" r="155" fill="#ffdbca" opacity=".48"/>
+<ellipse cx="239" cy="128" rx="214" ry="61" transform="rotate(-16 239 128)" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="262" cy="212" rx="128" ry="7" fill="#ea8053" opacity=".21" filter="url(#blur)"/>
+<g transform="translate(113 65) rotate(-12)" filter="url(#shadow)"><use href="#bubble" y="5" fill="#cc2937"/><use href="#bubble" fill="url(#a)" stroke="#ffae8e" stroke-width="1.6"/>
+<path d="M59 42C60 19 101 17 100 42C100 57 80 57 80 68" stroke="#fffcf3" stroke-width="13" stroke-linecap="round"/><circle cx="80" cy="88" r="7.4" fill="#fff"/></g>
+<g transform="translate(363 98) rotate(11) scale(-.82 .82)" filter="url(#shadow)"><use href="#bubble" y="6" fill="#ffcba9"/><use href="#bubble" fill="url(#c)" stroke="#fff" stroke-width="2"/>
+<g fill="url(#b)"><circle cx="46" cy="58" r="10"/><circle cx="78" cy="58" r="10"/><circle cx="110" cy="58" r="10"/></g></g>
+<g transform="translate(326 52) rotate(14)" filter="url(#shadow)"><rect width="48" height="48" x="-24" y="-24" rx="16" fill="url(#b)"/><path d="M-9 0L-2 7L10 -7" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<use href="#spark" x="95" y="75" fill="#ff962b"/><use href="#spark" x="392" y="142" fill="#fff"/><use href="#spark" x="292" y="78" fill="white"/><circle cx="104" cy="173" r="9" fill="url(#b)"/><circle cx="405" cy="92" r="6" fill="url(#a)"/></svg>
